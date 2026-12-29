@@ -10,7 +10,5 @@ permalink: /weeks/week-14/
 
 在採集的過程中，也開始比平常更頻繁地關注每日的氣象預報，甚至有些期待下雨，希望能在不同的天氣條件下進行實驗，看看雨水的加入是否會產生與平時截然不同的圖像。
 
+可以看出風特別大、幾乎無風、下雨時的不同
 ![圖ㄧ]({{ '/assets/images/w14-1.jpg' | relative_url }}) 
-![圖二]({{ '/assets/images/w14-2.jpg' | relative_url }}) 
-![圖三]({{ '/assets/images/w14-3.jpg' | relative_url }}) 
-![圖四]({{ '/assets/images/w14-4.jpg' | relative_url }}) 
