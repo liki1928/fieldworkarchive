@@ -15,7 +15,7 @@ permalink: /weeks/week-11/
 ![圖ㄧ]({{ '/assets/images/w11-1.jpg' | relative_url }})
 ![圖二]({{ '/assets/images/w11-2.jpg' | relative_url }})
 課堂中製作的時鐘<br>
-### _《拖延鐘》Procrastination Clock_<br>
+### 《拖延鐘》Procrastination Clock<br>
 我從文章裡電腦時鐘的例子得到一些靈感，Bastian提到，時鐘雖然可以很準確地告訴我們現在幾點，卻不一定能讓我們知道同一時間還有哪些重要的事情正在發生。<br>
 這讓我想到自己有一點拖延的習慣，常常明明有事情要做，卻一直拖到最後才開始，而且在拖延的過程中，我其實會一直看時間，注意距離 deadline 還剩多久。<br>
 所以我想設計一個有點壞掉的時鐘。它的分針和秒針都能正常運作，但時針是鬆動的，會因為重力而一直往下垂。<br>
