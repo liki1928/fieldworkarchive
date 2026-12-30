@@ -25,7 +25,7 @@ permalink: /weeks/week-12/
 分配角色：<br>
 * 寵物
 * 工程師
-* 溝通專員
+* 溝通師
 * 老人
 
 ## FRICTION｜摩擦
