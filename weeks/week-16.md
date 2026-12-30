@@ -50,14 +50,15 @@ permalink: /weeks/week-16/
 <!-- ![圖三]({{ '/assets/images/w16-3.mp4' | relative_url }}) -->
 <video controls playsinline preload="metadata" style="width: 68%;">
   <source
-    src="{{ '/assets/images/w16-3.mp4' | relative_url }}"
-    type="video/mp4">
-</video>
-<video controls playsinline preload="metadata">
-  <source
     src="{{ '/assets/images/w16-4.mp4' | relative_url }}"
     type="video/mp4">
 </video>
+<video controls playsinline preload="metadata" style="width: 68%;">
+  <source
+    src="{{ '/assets/images/w16-3.mp4' | relative_url }}"
+    type="video/mp4">
+</video>
+
 
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
