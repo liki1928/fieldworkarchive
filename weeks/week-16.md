@@ -47,7 +47,7 @@ permalink: /weeks/week-16/
 5. 影片、聲音或互動版本連結 -->
 ![圖ㄧ]({{ '/assets/images/w16-1.jpg' | relative_url }})
 ![圖二]({{ '/assets/images/w16-2.jpg' | relative_url }})
-
+![圖三]({{ '/assets/images/w16-3.mov' | relative_url }})
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 
