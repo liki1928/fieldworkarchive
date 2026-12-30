@@ -12,7 +12,7 @@ permalink: /weeks/week-16/
 ## WORK｜作品基本資料
 
 * **作品名稱：**《逐日拾風》
-* **媒材／形式：** 複合媒材（水、墨、紙、樹枝、線、水盤）
+* **媒材／形式：** 複合媒材（水、墨、紙、樹枝、繩、水盤）
 * **尺寸或時間長度：** 尺寸依場地而定
 * **發生或展示的場域：** 租屋處頂樓、校內（有風的地方）
 * **創作年份：** 2026
@@ -94,5 +94,23 @@ permalink: /weeks/week-16/
 《逐日拾風》不只是這堂課的期末成果，也是後續創作研究的起點。很開心叡平老師這學期開設了這堂課，也很慶幸自己選擇修了這門課。在此之前，我對於自己的創作方向及碩論主題其實都還處於相當迷茫的狀態，而這學期透過一次次的閱讀、實作與討論，讓我慢慢發現自己真正感興趣的事物，也讓原本有些停滯、不知道該往哪裡走的自己找到了一個出口。雖然未來還有許多需要探索與釐清的地方，但至少現在找到了一個自己願意持續投入，也期待看見它如何發展的創作方向。
 
 ## CREDITS｜協作者與來源
+<!-- 列出協作者、技術協助、場域提供者、引用資料、影像及聲音來源。 -->
+**課程指導：** 徐叡平老師<br>
+**碩論指導：** 賴雯淑老師<br>
+**創作回饋：** 期末外評老師、課堂同學（感謝和我聊過的同學們 ヾ(*´∀ ˋ*)ﾉ ）<br>
 
-列出協作者、技術協助、場域提供者、引用資料、影像及聲音來源。
+**作品製作與紀錄**
+- 創作、裝置設計與製作： 蕭力綺（裝置為現成物後加工）
+- 圖像採集、拓印與手工裝幀： 蕭力綺
+- 攝影與錄像紀錄： 蕭力綺、施品瑄（感謝腳架支援）
+
+**參考文獻**
+- Haraway, D. (1988). Situated knowledges: The science question in feminism and the privilege of partial perspective. Feminist Studies, 14(3), 575–599.
+- Ingold, T. (2010). Footprints through the weather-world: Walking, breathing, knowing. Journal of the Royal Anthropological Institute, 16(S1), S121–S139.
+- Gabrys, J. (2019). How to do things with sensors. University of Minnesota Press.
+- Roosth, S. (2009). Screaming yeast: Sonocytology, cytoplasmic milieus, and cellular subjectivities. Critical Inquiry, 35(2), 332–350.
+- Mol, A. (2021). Eating in theory. Duke University Press.（Knowing 章節）
+- Bastian, M. (2012). Fatally confused: Telling the time in the midst of ecological crises. Environmental Philosophy, 9(1), 23–48.
+- Peters, J. D. (2015). The marvelous clouds: Toward a philosophy of elemental media. University of Chicago Press.
+- Latour, B. (2005). Reassembling the social: An introduction to actor-network-theory. Oxford University Press.
+- Deleuze, G. (1994). Difference and repetition (P. Patton, Trans.). Columbia University Press. (Original work published 1968)
