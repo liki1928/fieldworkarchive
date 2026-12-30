@@ -48,7 +48,7 @@ permalink: /weeks/week-16/
 ![圖ㄧ]({{ '/assets/images/w16-1.jpg' | relative_url }})
 ![圖二]({{ '/assets/images/w16-2.jpg' | relative_url }})
 <!-- ![圖三]({{ '/assets/images/w16-3.mp4' | relative_url }}) -->
-<video controls playsinline preload="metadata" style="width: 69%;">
+<video controls playsinline preload="metadata" style="width: 67%;">
   <source
     src="{{ '/assets/images/w16-3.mp4' | relative_url }}"
     type="video/mp4">
@@ -56,6 +56,7 @@ permalink: /weeks/week-16/
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 <!-- 不要只說作品「受到場域啟發」。選擇三個具體的場域條件，說明它們如何轉化成作品決定。 -->
+
 | 場域中的條件、關係或事件 | 它如何改變作品的形式？ |
 | ------------ | ----------- |
 | 新竹的風具有不穩定性，每天的風力、風向及持續時間皆有所不同。 | 以風作為裝置的驅動力，不預設圖像的樣貌，讓每張圖像由當下的環境條件共同決定。 |
