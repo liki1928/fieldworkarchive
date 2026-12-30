@@ -53,6 +53,12 @@ permalink: /weeks/week-16/
     src="{{ '/assets/images/w16-3.mp4' | relative_url }}"
     type="video/mp4">
 </video>
+<video controls playsinline preload="metadata">
+  <source
+    src="{{ '/assets/images/w16-4.mp4' | relative_url }}"
+    type="video/mp4">
+</video>
+
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 <!-- 不要只說作品「受到場域啟發」。選擇三個具體的場域條件，說明它們如何轉化成作品決定。 -->
