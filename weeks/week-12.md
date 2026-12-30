@@ -14,6 +14,7 @@ permalink: /weeks/week-12/
 ![圖ㄧ]({{ '/assets/images/w12-1.jpg' | relative_url }})
 ![圖二]({{ '/assets/images/w12-2.jpg' | relative_url }})
 在原本的《拖延鐘》中，分針與秒針正常運轉，唯獨時針因鬆動而受到重力影響，始終向下垂落，象徵時間持續流逝，自己的行動卻停滯不前。改良後，我在秒針上固定筆芯，並在下方放置紙張，讓秒針隨著時間一圈又一圈地描繪相同的軌跡。原本細微的痕跡隨著時間逐漸加深，使原先難以察覺的時間流逝轉化為可見的累積。<br>
+### _．What if? Futures 工作坊_
 ![圖三]({{ '/assets/images/w12-3.jpg' | relative_url }})
 ![圖四]({{ '/assets/images/w12-4.jpg' | relative_url }})
 課堂中嘗試建立一個新的世界觀：<br>
