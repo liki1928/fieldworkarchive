@@ -48,7 +48,7 @@ permalink: /weeks/week-16/
 ![圖ㄧ]({{ '/assets/images/w16-1.jpg' | relative_url }})
 ![圖二]({{ '/assets/images/w16-2.jpg' | relative_url }})
 <!-- ![圖三]({{ '/assets/images/w16-3.mp4' | relative_url }}) -->
-<video controls playsinline preload="metadata" style="width: 67%;">
+<video controls playsinline preload="metadata" style="width: 68%;">
   <source
     src="{{ '/assets/images/w16-3.mp4' | relative_url }}"
     type="video/mp4">
